@@ -1,0 +1,40 @@
+<web-app xmlns="http://java.sun.com/xml/ns/javaee" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+         xsi:schemaLocation="http://java.sun.com/xml/ns/javaee 
+                             http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd" 
+         version="3.0">
+
+    <!-- Donor registration -->
+    <servlet>
+        <servlet-name>DonorRegisterServlet</servlet-name>
+        <servlet-class>com.blooddonation.servlets.DonorRegisterServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DonorRegisterServlet</servlet-name>
+        <url-pattern>/DonorRegisterServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- Hospital login -->
+    <servlet>
+        <servlet-name>HospitalLoginServlet</servlet-name>
+        <servlet-class>com.blooddonation.servlets.HospitalLoginServlet</servlet-class>
+    </servlet>
+
+<servlet>
+    <servlet-name>UpdateDonorServlet</servlet-name>
+    <servlet-class>com.blooddonation.servlets.UpdateDonorServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>UpdateDonorServlet</servlet-name>
+    <url-pattern>/UpdateDonorServlet</url-pattern>
+</servlet-mapping>
+
+<error-page>
+    <error-code>404</error-code>
+    <location>/notFound.jsp</location>
+</error-page>
+
+
+    <!-- (Add other servlets here in the same pattern) -->
+
+</web-app>
